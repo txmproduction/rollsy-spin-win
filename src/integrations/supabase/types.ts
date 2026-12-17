@@ -24,6 +24,7 @@ export type Database = {
           title: string
           type: string
         }
+        ComputedFields: never
         Insert: {
           body: string
           created_at?: string
@@ -66,6 +67,7 @@ export type Database = {
           status: string
           subject: string | null
         }
+        ComputedFields: never
         Insert: {
           body: string
           channel: string
@@ -122,6 +124,7 @@ export type Database = {
           phone: string | null
           terms_accepted: boolean
         }
+        ComputedFields: never
         Insert: {
           consent_at?: string | null
           consent_ip?: string | null
@@ -159,21 +162,22 @@ export type Database = {
       crm_segments: {
         Row: {
           created_at: string
-          filters: Json
+          filters: NonNullable<Json>
           id: string
           merchant_id: string
           name: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
-          filters?: Json
+          filters?: NonNullable<Json>
           id?: string
           merchant_id: string
           name: string
         }
         Update: {
           created_at?: string
-          filters?: Json
+          filters?: NonNullable<Json>
           id?: string
           merchant_id?: string
           name?: string
@@ -213,6 +217,7 @@ export type Database = {
           subscription_status: string | null
           trial_ends_at: string | null
         }
+        ComputedFields: never
         Insert: {
           access_status?: string
           always_win?: boolean
@@ -271,6 +276,7 @@ export type Database = {
           is_super_admin: boolean
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email?: string | null
@@ -296,6 +302,7 @@ export type Database = {
           p256dh: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           auth: string
           created_at?: string
@@ -328,6 +335,7 @@ export type Database = {
           short_label: string | null
           win_percent: number
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           created_at?: string
@@ -369,6 +377,7 @@ export type Database = {
           key: string
           value: string | null
         }
+        ComputedFields: never
         Insert: {
           key: string
           value?: string | null
@@ -392,6 +401,7 @@ export type Database = {
           result: string
           reward_id: string | null
         }
+        ComputedFields: never
         Insert: {
           client_id?: string | null
           code?: string | null
@@ -457,6 +467,7 @@ export type Database = {
           updated_at: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           cancel_at_period_end?: boolean | null
           created_at?: string | null
